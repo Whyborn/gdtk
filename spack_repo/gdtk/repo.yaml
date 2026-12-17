@@ -1,0 +1,5 @@
+# Spack package repository for the Gas Dynamics Toolkit (GDTk).
+# Register with:  spack repo add <path-to-gdtk>/spack_repo/gdtk
+repo:
+  namespace: gdtk
+  api: v2.0
